@@ -1,6 +1,6 @@
 {
-  "version": "3.0.1",
-  "url": "https://github.com/Nook2513/np-karaoke-updates/releases/tag/v3.0.1",
-  "notes": "- เพิ่มแถบเลื่อนแนวตั้ง (Scrollbar) ใน Tab 4 รองรับจอ 1366x768 และ Windows Scaling 125%\n- ปรับสไลด์ใน Tab 4 เป็น Modern Canvas Slider\n- ปรับสไตล์ Scrollbar ด้านขวาให้เรียบแบนเข้าชุดกัน",
+  "version": "3.0.2",
+  "url": "https://github.com/Nook2513/np-karaoke-updates/releases/tag/V3.0.2",
+  "notes": "- เพิ่มสโครลบาร์กรอบนอกรองรับจอ 1366x768\n- เพิ่มการแจ้งเตือนอัปเดตอัตโนมัติตอนเปิดโปรแกรม\n- อัปเดตเลขเวอร์ชันเป็น V3.0.2",
   "sha256": ""
 }
